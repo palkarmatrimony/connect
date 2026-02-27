@@ -55,8 +55,11 @@
   <div class="form-container">
     <h2>திருமண பதிவு படிவம்</h2>
     <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00DdN00000tqARq" method="POST">
+      <!-- Salesforce Org ID -->
       <input type="hidden" name="oid" value="00DdN00000tqARq">
-      <input type="hidden" name="retURL" value="http://thankyoupage.com">
+
+      <!-- Redirect after submission -->
+      <input type="hidden" name="retURL" value="https://palkarmatrimony.github.io/thankyoupage/">
 
       <label for="salutation">வாழ்த்து</label>
       <select id="salutation" name="salutation">
@@ -107,7 +110,7 @@
         <option value="KL">கேரளா</option>
         <option value="AP">ஆந்திரா</option>
         <option value="MH">மகாராஷ்டிரா</option>
-        <!-- keep other states as needed -->
+        <!-- add more states as needed -->
       </select>
 
       <label for="zip">அஞ்சல் குறியீடு</label>
